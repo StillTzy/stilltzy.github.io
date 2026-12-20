@@ -1,0 +1,13 @@
+title: Ziyu Tang
+url: https://stilltzy.github.io
+include: ["_pages"]
+exclude: ["README.md", "LICENSE"]
+author:
+  name: Ziyu Tang 汤子瑜
+  avatar: /portrait.png
+  headline: Undergraduate at Peking University
+  location: Beijing, China
+  email: stilltzy@stu.pku.edu.cn
+  googlescholar: "https://scholar.google.com/citations?user=dmn4zZMAAAAJ&hl=en"
+  github: StillTzy
+  orcid: https://orcid.org/0009-0002-1954-1547
