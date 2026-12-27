@@ -1,6 +1,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ site.title }} - Homepage</title>
+<link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+{% if page.url == "/" %}
+<title>Ziyu Tang (汤子瑜) | Peking University</title>
+<meta name="description" content="Ziyu Tang (汤子瑜) studies privacy-preserving computing and efficient AI at Peking University, focusing on fully homomorphic encryption and LLM inference.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ '/' | absolute_url | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Ziyu Tang",
+    "alternateName": "汤子瑜",
+    "affiliation": {"@type": "CollegeOrUniversity", "name": "Peking University"},
+    "sameAs": [
+      {{ site.author.orcid | jsonify }},
+      {{ site.author.googlescholar | jsonify }},
+      {{ site.author.github | prepend: 'https://github.com/' | jsonify }}
+    ]
+  }
+}
+</script>
+{% else %}
+<title>{{ page.title | default: site.title | escape }}</title>
+{% endif %}
 <link rel="stylesheet" href="/assets/css/main.css">
 <style>
 body,#main,.masthead,.sidebar,.page{animation:none!important}
